@@ -1,0 +1,24 @@
+{
+  "$schema": "https://openapi.vercel.sh/microfrontends.json",
+  "applications": {
+    "main": {
+      "development": {
+        "task": "dev",
+        "local": 3000
+      }
+    },
+    "subapp1": {
+      "development": {
+        "task": "dev",
+        "local": 3001
+      },
+      "routing": [
+        {
+          "paths": [
+            "/subprojects/subapp1/src/app*"
+          ]
+        }
+      ]
+    }
+  }
+}
