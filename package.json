@@ -4,8 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "dev:sub": "next dev --port 3001 subprojects/subapp1",
+    "dev:sub": "next dev -p 3001 subprojects/subapp1",
     "build": "next build",
+    "build:sub": "next build subprojects/subapp1",
     "start": "next start"
   },
   "dependencies": {
